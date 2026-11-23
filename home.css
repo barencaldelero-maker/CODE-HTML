@@ -1,0 +1,82 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: rgba(13, 12, 12);
+
+}
+.parent{
+    width: 1000px;
+    min-height: 50vh;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    align-items: center;
+    margin: 0px auto;
+    gap: 15px;
+}
+.box{
+    width: 300px;
+    height: 300px;
+}
+img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+}
+.wow{
+
+    width: 100%;
+    height: 100vh;
+    
+    background: url(ambuss.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: sans-serif;
+
+    display: flex;
+    align-items: center;
+}
+h1{
+    color: white;
+    font-size: 200px;
+
+}
+p{
+    color: white;
+    font-size: 20px;
+
+}
+button{
+    padding: 1.5rem 3rem;
+    font-size: 20px;
+    background-color: red;
+    color: wheat;
+    border: navy;
+    border-radius: 5px;
+}
+.hold{
+    width: 1700px;
+    margin: 0px auto;
+
+}
+.parent-header{
+    width: 100%;
+    padding: 1rem 2rem;
+    background-color: black;
+    
+    display: flex;
+    justify-content: space-between;
+
+}
+h2{
+    color: white;
+}
