@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERSONA | Creative Portfolio</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="parent-header">
+        <h2>PERSONA.</h2>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#services">SERVICES</a>
+            <a href="#about">ABOUT US</a>
+            <a href="#blog">BLOG</a>
+            <a href="#contact">CONTACT US</a>
+        </nav>
+
+        <a href="#contact" class="nav-button">Let's Talk</a>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="wow" id="home">
+
+        <div class="hold">
+            <h1>CREATIVE<br>PORTFOLIO.</h1>
+
+            <p>
+                Welcome to Persona. A space where creativity,
+                ideas, and passion come together.
+            </p>
+
+            <a href="#services" class="main-button">
+                Explore More
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="portfolio" id="services">
+
+        <div class="section-title">
+            <h2>MY SERVICES</h2>
+            <p>Explore what we can offer.</p>
+        </div>
+
+        <div class="parent">
+
+            <div class="box">
+                <img src="ambuss.jpg" alt="Service One">
+                <h3>Creative Design</h3>
+                <p>Creative and modern designs.</p>
+            </div>
+
+            <div class="box">
+                <img src="ambuss.jpg" alt="Service Two">
+                <h3>Visual Presentation</h3>
+                <p>Presenting ideas through visuals.</p>
+            </div>
+
+            <div class="box">
+                <img src="ambuss.jpg" alt="Service Three">
+                <h3>Digital Creativity</h3>
+                <p>Bringing creative ideas to life.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT US SECTION -->
+    <section class="about" id="about">
+
+        <h2>ABOUT PERSONA</h2>
+
+        <p>
+            Persona is a creative portfolio designed to showcase
+            different projects, ideas, and creative works.
+            Our goal is to present creativity through simple,
+            clean, and meaningful designs.
+        </p>
+
+    </section>
+
+
+    <!-- BLOG SECTION -->
+    <section class="blog" id="blog">
+
+        <div class="section-title">
+            <h2>LATEST UPDATES</h2>
+            <p>Discover our latest activities and projects.</p>
+        </div>
+
+        <div class="blog-content">
+            <h3>Welcome to Persona</h3>
+
+            <p>
+                Stay updated with our latest creative projects,
+                activities, and new ideas.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+
+        <h2>GET IN TOUCH</h2>
+
+        <p>
+            Have a question or an idea?
+            Feel free to reach out to us.
+        </p>
+
+        <a href="mailto:hello@persona.com" class="main-button">
+            Contact Us
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>PERSONA.</h2>
+        <p>© 2026 Persona. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
