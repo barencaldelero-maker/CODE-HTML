@@ -22,6 +22,17 @@ body{
     margin: 0px auto;
     gap: 15px;
 }
+.hala{
+      font-size: 50px;
+
+
+}
+.text{
+     display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
 .box{
     width: 300px;
     height: 300px;
@@ -46,8 +57,10 @@ img{
     align-items: center;
 }
 h1{
+    font-style: italic;
     color: white;
-    font-size: 200px;
+    font-size: 100px
+    ;
 
 }
 p{
@@ -55,12 +68,21 @@ p{
     font-size: 20px;
 
 }
-button{
+
+.btn1{
     padding: 1.5rem 3rem;
     font-size: 20px;
     background-color: red;
     color: wheat;
     border: navy;
+    border-radius: 5px;
+}
+.button{
+    padding: 1.5rem 3rem;
+    font-size: 20px;
+    background-color: rgb(21, 134, 6);
+    color: wheat;
+    border: rgb(0, 0, 0);
     border-radius: 5px;
 }
 .hold{
